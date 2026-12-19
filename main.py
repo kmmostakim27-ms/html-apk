@@ -11,7 +11,7 @@ import telebot
 from PIL import Image, ImageDraw, ImageFilter
 from telebot import types
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
+BOT_TOKEN = os.environ.get("9236289901:AAGNtjWhs2toenuXdoZDrRw1ZpdlOMxL5lw", "")
 API_URL = "https://app-creator-x.ueu.workers.dev/api/v1/build"
 BANNER_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "apk_converter_banner.png")
 
